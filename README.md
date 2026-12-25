@@ -4,6 +4,9 @@ An end-to-end Business Intelligence and Data Modeling portfolio project built on
 
 ---
 
+> **Full Documentation:** [Read the Detailed Project Report (PDF)](docs/olist_project_report.pdf)
+
+---
 ## Tech Stack & Architecture
 
 * **Database & ELT:** PostgreSQL 14, pgAdmin 4
