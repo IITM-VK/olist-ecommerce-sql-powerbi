@@ -1,0 +1,8 @@
+# Raw dataset CSVs (download from Kaggle)
+data/
+*.csv
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
